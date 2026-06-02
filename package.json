@@ -1,0 +1,13 @@
+{
+  "name": "borges-landeiro-acm",
+  "version": "1.0.0",
+  "description": "Avaliação imobiliária com integração real a APIs de portais imobiliários.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4",
+    "node-fetch": "^2.6.7"
+  }
+}

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment Borges Landeiro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="landing-shell">
+        <section class="hero-screen active" id="hero-screen">
+            <div class="hero-copy">
+                <span class="eyebrow">Avaliação Premium</span>
+                <h1>Descubra quanto vale seu apartamento no Borges Landeiro</h1>
+                <p>Receba uma Análise Comparativa de Mercado baseada nos valores atuais do metro quadrado da Ceilândia Norte.</p>
+                <div class="hero-highlights">
+                    <span>✓ Avaliação Gratuita</span>
+                    <span>✓ Resultado Profissional</span>
+                    <span>✓ Relatório em PDF</span>
+                    <span>✓ Atualizado com o mercado local</span>
+                </div>
+                <button class="btn gold-btn" id="start-valuation">INICIAR MINHA AVALIAÇÃO</button>
+            </div>
+            <div class="hero-panel">
+                <div class="hero-card premium-card">
+                    <span class="premium-badge">Borges Landeiro</span>
+                    <h2>Exclusividade para proprietários de apartamentos</h2>
+                    <p>Uma avaliação sofisticada para quem busca a melhor negociação no mercado local.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="progress-panel hidden" id="progress-panel">
+            <div class="progress-head">
+                <div>
+                    <p class="step-number" id="step-number">Etapa 1 de 8</p>
+                    <h2 class="step-title" id="step-title">Qual a metragem do seu apartamento?</h2>
+                    <p class="step-description" id="step-description">Esse é o principal fator utilizado para calcular o valor do seu imóvel.</p>
+                </div>
+                <p class="progress-percent" id="progress-percent">0% concluído</p>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+            </div>
+        </section>
+
+        <main class="step-container">
+            <section class="screen step-screen" id="step-1">
+                <div class="step-card">
+                    <label class="field-label">Qual a metragem do seu apartamento?</label>
+                    <input type="number" id="input-area" min="10" placeholder="Digite em m²" />
+                    <p class="note">Esse é o principal fator utilizado para calcular o valor do seu imóvel.</p>
+                    <button class="btn red-btn" id="step-1-next">Continuar</button>
+                </div>
+            </section>
+
+            <section class="screen step-screen hidden" id="step-2">
+                <div class="step-card">
+                    <p class="section-label">Quantos quartos possui?</p>
+                    <div class="option-grid">
+                        <button class="option-btn" data-key="quartos" data-value="1">1 Quarto</button>
+                        <button class="option-btn" data-key="quartos" data-value="2">2 Quartos</button>
+                        <button class="option-btn" data-key="quartos" data-value="3">3 Quartos</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="screen step-screen hidden" id="step-3">
+                <div class="step-card">
+                    <p class="section-label">Possui suíte?</p>
+                    <div class="option-grid center-two">
+                        <button class="option-btn" data-key="suite" data-value="true">Sim</button>
+                        <button class="option-btn" data-key="suite" data-value="false">Não</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="screen step-screen hidden" id="step-4">
+                <div class="step-card">
+                    <p class="section-label">Quantas vagas de garagem?</p>
+                    <div class="option-grid">
+                        <button class="option-btn" data-key="vagas" data-value="0">0</button>
+                        <button class="option-btn" data-key="vagas" data-value="1">1</button>
+                        <button class="option-btn" data-key="vagas" data-value="2">2</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="screen step-screen hidden" id="step-5">
+                <div class="step-card">
+                    <p class="section-label">Qual o padrão de acabamento?</p>
+                    <div class="option-grid cards-grid">
+                        <button class="option-card" data-key="acabamento" data-value="Original">
+                            <span>Original</span>
+                        </button>
+                        <button class="option-card" data-key="acabamento" data-value="Semi Reformado">
+                            <span>Semi Reformado</span>
+                        </button>
+                        <button class="option-card" data-key="acabamento" data-value="Reformado">
+                            <span>Reformado</span>
+                        </button>
+                        <button class="option-card" data-key="acabamento" data-value="Alto Padrão">
+                            <span>Alto Padrão</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="screen step-screen hidden" id="step-6">
+                <div class="step-card">
+                    <p class="section-label">Seu apartamento está:</p>
+                    <div class="option-grid">
+                        <button class="option-btn" data-key="status" data-value="Quitado">Quitado</button>
+                        <button class="option-btn" data-key="status" data-value="Financiado">Financiado</button>
+                        <button class="option-btn" data-key="status" data-value="Não informado">Não informado</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="screen step-screen hidden" id="step-7">
+                <div class="step-card">
+                    <p class="section-label">Pretende vender?</p>
+                    <div class="option-grid">
+                        <button class="option-btn" data-key="venda" data-value="Imediatamente">Imediatamente</button>
+                        <button class="option-btn" data-key="venda" data-value="Até 3 meses">Até 3 meses</button>
+                        <button class="option-btn" data-key="venda" data-value="Até 6 meses">Até 6 meses</button>
+                        <button class="option-btn" data-key="venda" data-value="Somente pesquisando">Somente pesquisando</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="screen processing-screen hidden" id="step-8">
+                <div class="step-card processing-card">
+                    <h2>Processando sua avaliação</h2>
+                    <div class="processing-animation"></div>
+                    <div class="processing-messages" id="processing-messages"></div>
+                </div>
+            </section>
+
+            <section class="screen lead-screen hidden" id="lead-screen">
+                <div class="lead-card">
+                    <span class="section-label">Sua avaliação está pronta.</span>
+                    <h2>Receba gratuitamente seu relatório completo em PDF.</h2>
+                    <p>Insira seus dados para receber a estimativa de valor e a faixa recomendada de negociação.</p>
+                    <form id="lead-form">
+                        <label>
+                            <span>Nome</span>
+                            <input type="text" id="owner-name" placeholder="Nome completo" required />
+                        </label>
+                        <label>
+                            <span>WhatsApp</span>
+                            <input type="tel" id="owner-whatsapp" placeholder="(61) 9 8101-5266" required />
+                        </label>
+                        <label>
+                            <span>E-mail</span>
+                            <input type="email" id="owner-email" placeholder="seu@email.com" required />
+                        </label>
+                        <button class="btn gold-btn" type="submit">RECEBER AVALIAÇÃO</button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="screen result-screen hidden" id="result-screen">
+                <div class="result-header">
+                    <span class="eyebrow gold-eyebrow">Avaliação Exclusiva</span>
+                    <h2>Estimativa de valor do seu apartamento</h2>
+                    <p>Relatório profissional criado por Alisson Lacerda com base em dados reais de mercado.</p>
+                </div>
+
+                <div class="result-grid premium-results">
+                    <div class="gold-card">
+                        <span>VALOR MÍNIMO</span>
+                        <strong id="result-minimum">R$ 0</strong>
+                    </div>
+                    <div class="gold-card highlight-card">
+                        <span>VALOR RECOMENDADO</span>
+                        <strong id="result-average">R$ 0</strong>
+                    </div>
+                    <div class="gold-card">
+                        <span>VALOR MÁXIMO</span>
+                        <strong id="result-maximum">R$ 0</strong>
+                    </div>
+                </div>
+
+                <div class="result-summary" id="result-summary"></div>
+                <div class="result-actions">
+                    <button class="btn gold-btn" id="download-pdf">GERAR PDF PROFISSIONAL</button>
+                    <a class="btn red-btn" href="https://wa.me/5561981015266?text=Ol%C3%A1%2C%20quero%20uma%20avalia%C3%A7%C3%A3o%20presencial%20do%20meu%20apartamento%20no%20Borges%20Landeiro." target="_blank">FALAR COM ALISSON LACERDA</a>
+                </div>
+            </section>
+        </main>
+
+        <section class="authority-section hidden" id="authority-section">
+            <div class="authority-card">
+                <img src="assets/alisson.png" alt="Foto do corretor Alisson Lacerda">
+                <div>
+                    <span class="section-label">Análise elaborada por</span>
+                    <h3>Alisson Lacerda – CRECI 26.488</h3>
+                    <p>Especialista em apartamentos do Borges Landeiro e região, entregando avaliações de alto padrão para proprietários exigentes.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="final-cta hidden" id="final-cta">
+            <div class="final-card">
+                <div>
+                    <span>Deseja uma avaliação ainda mais precisa?</span>
+                    <h3>Solicite uma visita presencial.</h3>
+                </div>
+                <a class="btn gold-btn" href="https://wa.me/5561981015266?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20visita%20presencial%20para%20avalia%C3%A7%C3%A3o%20do%20apartamento%20no%20Borges%20Landeiro." target="_blank">FALAR COM ALISSON LACERDA</a>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+</body>
+</html>
